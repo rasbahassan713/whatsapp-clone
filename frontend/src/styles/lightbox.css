@@ -1,0 +1,118 @@
+/* src/styles/lightbox.css */
+
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease;
+}
+
+.lightbox-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), transparent);
+}
+
+.lightbox-header-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lightbox-sender {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.lightbox-time {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.6);
+}
+
+.lightbox-header-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.lightbox-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: background 0.2s;
+}
+
+.lightbox-btn:hover { background: rgba(255,255,255,0.2); }
+.lightbox-btn svg   { width: 20px; height: 20px; }
+
+/* ── Image ───────────────────────────────────────────────────────── */
+.lightbox-img-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 90vw;
+  max-height: 85vh;
+}
+
+.lightbox-img-wrapper img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: 4px;
+  user-select: none;
+}
+
+/* ── Footer ──────────────────────────────────────────────────────── */
+.lightbox-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+.lightbox-download-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 20px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 20px;
+  color: white;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.lightbox-download-btn:hover {
+  background: rgba(255,255,255,0.25);
+  color: white;
+}
+
+.lightbox-download-btn svg {
+  width: 16px;
+  height: 16px;
+}
